@@ -252,13 +252,11 @@ You shouldn't use too many single-line comments, for example, this:
 ```
 Comments are good, but there is a risk of over-commenting. Never use comments to explain how your code works; it is better to write code that is self-explanatory, as explaining poorly written code is a waste of time.<br>
 When you are writing a comments document, a good way is use multi-line comments. But you can use the single-line comemnts, too. For example:
-```C
-// ----- THIS IS A SUBJECT -----
-// Chapter A.
-//   ...
-// ------- END OF TEXT ---------
+```c
+// This is a example of single-line comments.
+// ...
 ```
-You should try to ensure that the number of `=` or `-` characters at the beginning and end of the comment matches, and that the closing text (such as `END OF TEXT`) aligns roughly with the position of the opening text.
+ 
 #### Multi-Line Comments
 The multi-line comments is a good way to write comments document.<br>
 For examples:
